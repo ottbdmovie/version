@@ -1,6 +1,6 @@
 { 
   "AppHomeUrl": "https://vco.wuaze.com",
-  "update_type": "optional",
+  "update_type": "mandatory",
   "versionCode": 42,
   "downloadUrl": "https://vco.wuaze.com/app/load/jhinuk/",
   "notes": " v4.2 latest updated  "
